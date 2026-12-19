@@ -1,0 +1,6 @@
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.4.6
+plotly==6.9.0
+lifelines==0.30.3
+requests==2.34.2
